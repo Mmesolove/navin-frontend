@@ -13,6 +13,7 @@ import UserManagement from './pages/dashboard/Company/UserManagement/UserManagem
 import CompanySettings from './pages/dashboard/Company/Settings/CompanySettings';
 import HelpCenter from './pages/HelpCenter/HelpCenter';
 import CreateShipment from './pages/dashboard/Company/CreateShipment/CreateShipment';
+import ShipmentHistory from './pages/Dashboard/Customer/ShipmentHistory/ShipmentHistory';
 import DashboardLayout from './components/layout/DashboardLayout';
 import ProtectedRoute from './components/auth/ProtectedRoute/ProtectedRoute';
 import './App.css';
@@ -51,6 +52,10 @@ const router = createBrowserRouter([
           {
             path: '/dashboard/shipments/create',
             element: <CreateShipment />,
+          },
+          {
+            path: '/dashboard/shipments/history',
+            element: <ShipmentHistory />,
           },
           {
             path: '/dashboard/blockchain-ledger',
